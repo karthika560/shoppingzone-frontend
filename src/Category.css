@@ -1,0 +1,167 @@
+
+.categoryPage {
+    min-height: 100vh;
+    padding: 1px 5%;
+    background: #ffffff;
+}
+.categoryHeader {
+    text-align: center;
+   
+}
+.categoryBreadcrumb {
+    font-size: 12px;
+    color: #888;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+.categoryHeader h1 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #51b3c5;
+    
+}
+.categoryHeader p:last-child {
+    color: #777;
+    font-size: 15px;
+}
+.categoryGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+.categoryCard {
+    cursor: pointer;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #f5f5f5;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.categoryCard:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+.categoryCard:focus-visible {
+    outline: 3px solid #222;
+    outline-offset: 3px;
+}
+.categoryImage {
+    height: 270px;
+    position: relative;
+    overflow: hidden;
+}
+.categoryImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+.categoryCard:hover .categoryImage img {
+    transform: scale(1.08);
+}
+.categoryImagePlaceholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #e5e7eb, #cbd5e1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.categoryImagePlaceholder span {
+    font-size: 90px;
+    font-weight: 700;
+    color: #64748b;
+}
+.categoryOverlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.8),
+        rgba(0, 0, 0, 0.05)
+    );
+}
+.categoryImageText {
+    position: absolute;
+    bottom: 22px;
+    left: 20px;
+    color: white;
+    z-index: 2;
+}
+.categoryImageText h2 {
+    font-size: 23px;
+    margin-bottom: 7px;
+    text-transform: capitalize;
+}
+.categoryImageText p {
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+.categoryExplore {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-bottom: 1px solid white;
+    padding-bottom: 4px;
+}
+.categoryStatus {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    color: #555;
+}
+.categoryLoader {
+    width: 38px;
+    height: 38px;
+    border: 4px solid #ddd;
+    border-top: 4px solid #222;
+    border-radius: 50%;
+    animation: categorySpin 0.8s linear infinite;
+}
+@keyframes categorySpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+.categoryStatus button {
+    background: #222;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+@media (max-width: 1000px) {
+    .categoryGrid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+@media (max-width: 700px) {
+    .categoryGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+    .categoryImage {
+        height: 220px;
+    }
+    .categoryImageText {
+        left: 12px;
+        bottom: 15px;
+    }
+    .categoryImageText h2 {
+        font-size: 18px;
+    }
+}
+@media (max-width: 420px) {
+    .categoryGrid {
+        grid-template-columns: 1fr;
+    }
+    .categoryImage {
+        height: 250px;
+    }
+}
+
+
+

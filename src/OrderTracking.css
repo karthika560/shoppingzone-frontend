@@ -1,0 +1,297 @@
+
+.tracking-page {
+  max-width: 1050px;
+  margin: 40px auto;
+  padding: 20px;
+  color: #202938;
+}
+
+.tracking-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #374151;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+.tracking-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.tracking-logo {
+  width: 65px;
+  height: 65px;
+  background: #e8efff;
+  color: #315bea;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+}
+
+.tracking-heading h1 {
+  margin: 0 0 7px;
+  font-size: 28px;
+}
+
+.tracking-heading p {
+  color: #777;
+  margin: 0;
+}
+
+.tracking-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 22px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.tracking-card h2 {
+  font-size: 20px;
+  margin: 0 0 25px;
+}
+
+.tracking-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.tracking-card-header span:first-child {
+  color: #888;
+  font-size: 12px;
+}
+
+.tracking-card-header h3 {
+  margin: 7px 0 0;
+  font-size: 17px;
+  word-break: break-all;
+}
+
+.tracking-status {
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.tracking-status.active {
+  background: #e5f8ed;
+  color: #16834b;
+}
+
+.tracking-status.cancelled {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.tracking-products {
+  padding: 20px 0;
+}
+
+.tracking-product {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 0;
+}
+
+.tracking-product img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border: 1px solid #eee;
+  border-radius: 10px;
+}
+
+.tracking-product h3 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+.tracking-product p {
+  color: #777;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.tracking-product strong {
+  display: block;
+  margin-top: 8px;
+}
+
+.tracking-total {
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 17px;
+}
+
+.tracking-total strong {
+  color: #315bea;
+}
+
+.tracking-timeline {
+  position: relative;
+  padding-left: 10px;
+}
+
+.tracking-step {
+  display: flex;
+  gap: 20px;
+  position: relative;
+  min-height: 105px;
+}
+
+.tracking-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 19px;
+  top: 42px;
+  height: 65px;
+  width: 2px;
+  background: #ddd;
+}
+
+.tracking-step.completed:not(:last-child)::after {
+  background: #20a464;
+}
+
+.tracking-step-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #f0f0f0;
+  color: #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  z-index: 1;
+}
+
+.tracking-step.completed .tracking-step-icon {
+  background: #dff7e9;
+  color: #169b5a;
+}
+
+.tracking-step-content h3 {
+  margin: 3px 0 7px;
+  font-size: 15px;
+}
+
+.tracking-step-content p {
+  color: #888;
+  font-size: 13px;
+  margin: 0;
+}
+
+.current-tracking {
+  display: inline-block;
+  margin-top: 9px;
+  background: #e8efff;
+  color: #315bea;
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.delivery-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.delivery-info:last-child {
+  border-bottom: none;
+}
+
+.delivery-info > svg {
+  color: #315bea;
+  font-size: 20px;
+  margin-top: 3px;
+}
+
+.delivery-info h4 {
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+
+.delivery-info p {
+  margin: 0;
+  color: #777;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.cancelled-message {
+  text-align: center;
+  padding: 30px 10px;
+  color: #dc2626;
+}
+
+.cancelled-message svg {
+  font-size: 35px;
+}
+
+.tracking-message {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.tracking-message > svg {
+  font-size: 40px;
+  color: #315bea;
+}
+
+.tracking-message button {
+  background: #315bea;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .tracking-page {
+    margin: 15px auto;
+    padding: 12px;
+  }
+
+  .tracking-heading h1 {
+    font-size: 22px;
+  }
+
+  .tracking-card {
+    padding: 16px;
+  }
+
+  .tracking-product img {
+    width: 75px;
+    height: 75px;
+  }
+
+  .tracking-card-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
